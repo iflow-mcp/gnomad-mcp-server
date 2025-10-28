@@ -1,5 +1,5 @@
 {
-  "name": "gnomad-mcp-server",
+  "name": "@iflow-mcp/gnomad-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for gnomAD (Genome Aggregation Database) GraphQL API",
   "main": "dist/index.js",
